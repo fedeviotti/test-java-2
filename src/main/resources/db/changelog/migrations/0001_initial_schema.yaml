@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0001_initial_schema
+      author: system
+      comment: Initial schema placeholder
+      changes:
+        - sql:
+            sql: SELECT 1
